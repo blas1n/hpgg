@@ -729,7 +729,7 @@ export const ko = {
     },
     mapsTitle: "많이 한 전장",
     gamesWr: (games: string) => `${games}게임 · `,
-    /** Heroes Profile game modes, as the game names them (sources in docs/HANDOFF.md "Localisation"). */
+    /** Heroes Profile game modes, as the game names them. */
     modes: { sl: "폭풍 리그", qm: "빠른 대전", ud: "일반 선발전", ar: "무작위 영웅 대전", hl: "영웅 리그", tl: "팀 리그" },
     games: {
       briefTitle: (n: string) => `최근 ${n}경기`,

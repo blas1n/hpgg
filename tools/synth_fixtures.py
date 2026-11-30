@@ -3,7 +3,7 @@
 hpgg.win shut down on 2026-11-28 and the repository stays public as a portfolio. HP's API terms
 forbid giving its data to others (§3) and require deleting it when the licence ends (§9), so the
 fixtures that came from HP are rewritten by this tool and their old contents are removed from
-history (docs/SHUTDOWN-2026-11-28.md).
+history.
 
 What changes: every number HP measured (games, wins, rates, damage, MMR, ...) is drawn again at
 random, keeping only its number of digits; counts that belong together (wins + losses = games, win

@@ -63,7 +63,7 @@ Page views are GoatCounter's (one per page per visit, no cookies); searches and 
 
 Engineering habits that held for the whole project: test first, unit tests on both sides (pytest about 630,
 vitest about 500), Playwright end-to-end tests over the static export (about 250, including contrast checks for both
-themes at two widths), strict mypy and ruff in CI, and design notes for every larger decision in `docs/`.
+themes at two widths), strict mypy and ruff in CI, and a written design note before every larger decision.
 
 ## Run it locally
 
@@ -77,10 +77,6 @@ DATA_DIR=tests/e2e-data npm run dev         # browse the site on synthetic data 
 The collector and the API need a Heroes Profile API key (`.env.example`); without one, everything above still runs
 on the synthetic fixtures.
 
-## Docs
-
-`docs/DESIGN-*.md` are the design notes in order, `docs/HANDOFF.md` the operating notes, `docs/ROADMAP.md` what was
-planned and dropped, and `docs/SHUTDOWN-2026-11-28.md` how the service was shut down.
 
 ## License and forks
 

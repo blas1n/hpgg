@@ -33,7 +33,7 @@ describe("scoreRow", () => {
 
 // This block used to pin our tiers against a real-world reference (hots.gg) on the real 2026-09-28 Heroes Profile
 // snapshots. Those snapshots were replaced by synthetic numbers when the service shut down (HP data may not stay in the
-// public repo, docs/SHUTDOWN-2026-11-28.md), so a comparison with another site cannot hold any more. What stays is the
+// public repo), so a comparison with another site cannot hold any more. What stays is the
 // formula itself on these fixtures: who is ranked, where the tier cuts fall for that N, and ranks that follow the scores.
 describe("tier formula on the 2026-09-28 fixtures (synthetic numbers)", () => {
   // the cut shares written out here, not read from CUTS, so a changed cut fails this test

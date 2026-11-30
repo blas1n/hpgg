@@ -96,7 +96,7 @@ class Settings(BaseSettings):
     pool_min_games: int = 5
     oauth_state_ttl_seconds: int = 600
 
-    # The owner's MCP (`server/mcp/`, docs/DESIGN-2026-11-11-owner-mcp.md): ChatGPT reads the
+    # The owner's MCP (`server/mcp/`): ChatGPT reads the
     # owner's Storm League games. HP's API terms §3 allow HP data on our own API for personal use
     # only, so tokens go to this one Battle.net account; empty = no MCP routes at all.
     mcp_owner_battletag: str = ""
