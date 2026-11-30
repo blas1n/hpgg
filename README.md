@@ -89,18 +89,9 @@ to carry the site on is welcome. If you do:
 
 - **Share your source.** If you run a modified version as a site or service, its users must be able to get the
   source of that version under the same license (AGPL section 13).
-- **Credit the original.** Keep `NOTICE.md`, and show on your site that it is based on HPGG by DongHwi Kim, with a
+- **Credit the original.** Keep `NOTICE.md`, and show on your site that it is based on HPGG by blasin, with a
   link to this repository.
 - **Use your own name.** Do not call your site "HPGG" or "hpgg.win", and do not present it as the original or as
   endorsed by its author.
 - **Bring your own data access.** No Heroes Profile data is included. You need your own Heroes Profile API access
   (and your own Battle.net developer client for sign-in) and must follow their terms.
-
-### 포크해서 이어 하려는 분께
-
-코드는 [AGPL-3.0](LICENSE)과 [NOTICE.md](NOTICE.md)의 추가 조건을 따릅니다. 포크해서 이어 운영하셔도 됩니다. 다만:
-
-- **소스 공개:** 고친 버전으로 사이트를 운영하면, 그 버전의 소스를 같은 라이선스로 이용자에게 공개해야 합니다.
-- **원작 표시:** `NOTICE.md`를 유지하고, 사이트에 HPGG(DongHwi Kim)를 바탕으로 했다는 것과 이 저장소 링크를 표시해 주세요.
-- **이름:** "HPGG"·"hpgg.win" 이름을 쓰거나 원본·원작자 공인인 것처럼 보이게 하면 안 됩니다.
-- **데이터:** Heroes Profile 데이터는 들어 있지 않습니다. 직접 Heroes Profile API를 구독하고(로그인을 쓰려면 Battle.net 개발자 클라이언트도) 그 약관을 따라야 합니다.
