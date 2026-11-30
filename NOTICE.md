@@ -1,6 +1,6 @@
 # NOTICE
 
-HPGG — Copyright (C) 2026 DongHwi Kim
+HPGG — Copyright (C) 2026 blasin
 
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU Affero General
 Public License as published by the Free Software Foundation, version 3 (see [LICENSE](LICENSE)). It is distributed
@@ -12,7 +12,7 @@ These terms are added under section 7 of the license and apply to every copy and
 
 1. **Attribution — section 7(b).** A modified version must keep this NOTICE file, and any site or service run on it
    must show, somewhere a user can find it (for example the footer or an "about" page), that it is based on HPGG by
-   DongHwi Kim with a link to https://github.com/blas1n/hpgg.
+   blasin with a link to https://github.com/blas1n/hpgg.
 2. **Not the original — section 7(c).** A modified version must be marked as different from the original and must
    not say or suggest that it is HPGG, hpgg.win, or made or endorsed by the original author.
 3. **Names — section 7(e).** The license grants no right to use the names "HPGG" or "hpgg.win", or their logos, as
