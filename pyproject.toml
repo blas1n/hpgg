@@ -1,7 +1,8 @@
 [project]
 name = "hpgg-collector"
 version = "0.1.0"
-description = "hotsmeta.gg — Heroes Profile API v1 daily hero-stats collector"
+description = "HPGG — Heroes Profile API v1 daily hero-stats collector"
+license = "AGPL-3.0-only"
 requires-python = ">=3.11"
 dependencies = [
     "aiosqlite>=0.20",
