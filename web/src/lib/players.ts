@@ -1,5 +1,5 @@
 /** Player search (전적 검색): API client and view model. The API is our server (api.hpgg.win), which
- * calls Heroes Profile /players with the key and caches the answer; see docs/HANDOFF.md "Server". */
+ * calls Heroes Profile /players with the key and caches the answer. */
 import type { HeroInfo, HeroTable, MapTable } from "../data";
 import { localizedPath, type Locale } from "../i18n/locale";
 import { messages, type Messages } from "../i18n/messages";

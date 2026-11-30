@@ -1,5 +1,4 @@
-"""tools/synth_fixtures.py: test fixtures without Heroes Profile data (HP API terms §3/§9,
-docs/SHUTDOWN-2026-11-28.md).
+"""tools/synth_fixtures.py: test fixtures without Heroes Profile data (HP API terms §3/§9).
 
 Every number HP measured is redrawn at random, keeping only its number of digits; counts that belong
 together (wins/losses/games/win rate) are made consistent again; game facts (hero, map and talent

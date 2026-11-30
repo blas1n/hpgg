@@ -1,7 +1,6 @@
 """How many people used hpgg.win: the numbers for the portfolio README, taken on shutdown day.
 
-Run on the Mac mini before the API's database and the GoatCounter site are deleted
-(docs/SHUTDOWN-2026-11-28.md):
+Run on the Mac mini before the API's database and the GoatCounter site are deleted:
 
     uv run python -m tools.usage_report --env deploy/.env --end 2026-11-28
 

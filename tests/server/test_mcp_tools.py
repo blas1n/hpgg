@@ -1,4 +1,4 @@
-"""The owner-only MCP's tools (docs/DESIGN-2026-11-11-owner-mcp.md): the owner's Storm League
+"""The owner-only MCP's tools: the owner's Storm League
 games, kept in `owner_matches` and refreshed on use; one game's ten players on demand; plain
 counts by hero, map, role or draft position; the hero pool; the high-tier baseline.
 

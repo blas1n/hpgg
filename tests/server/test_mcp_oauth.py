@@ -1,4 +1,4 @@
-"""The owner-only MCP's OAuth (docs/DESIGN-2026-11-11-owner-mcp.md, owner 2026-11-11).
+"""The owner-only MCP's OAuth (owner 2026-11-11).
 
 ChatGPT connects to a remote MCP only through OAuth 2.1 (authorization code + PKCE S256) with
 dynamic client registration. HP-GG is the authorization server; a token is issued only after the
